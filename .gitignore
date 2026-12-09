@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+terraform.tfvars
+crash.log
+_backup_before_fixes/
+github-credential.json
+FIXES_APPLIED.md
+VALIDATION_REPORT.md
+terraform.tfvars.example
