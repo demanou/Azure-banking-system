@@ -1,4 +1,4 @@
-name: Deploy Bnking System to Azure
+name: Deploy Banking System to Azure
 
 on:
   workflow_dispatch:
